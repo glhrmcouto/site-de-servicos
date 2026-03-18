@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mario Bross</title>
+</head>
+
+<body>
+
+    <div class="mascara-formulario" onclick="fecharForm()"></div>
+
+    <div class="caixa-mae">
+
+        <div class="caixa-principal">
+            <img src="./img/logo.png" alt="logo mario bros">
+
+            <p> 🔧 Encanadores Mario & Luigi - Resolvendo Seus Problemas Hidráulicos Com Estilo! 🔧</p>
+            <p>
+                Você já se encontrou em uma situação de emergência com encanamento? Vazamentos inesperados, canos
+                entupidos ou torneiras que não param de pingar? Não se preocupe, porque estamos aqui para salvar o dia!
+                Apresentamos a vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!
+            </p>
+
+            <button onclick="abrirForm()" class="botao-contato"> Entre em contato</button>
+        </div>
+
+        <div>
+            <img src="./img/mario.png" alt="logo mario e luigi" class="imagem-mario-luigi">
+        </div>
+
+    </div>
+
+    <div class="caixa-video">
+
+        <video src="./img/video.mp4" autoplay muted loop></video>
+        <div class="mascara"></div>
+    </div>
+
+    <a href="https:google.com"> <!-- colocar o link do wpp com o gerador de links na web-->
+        <img src="./img/whatsapp.png" alt="link wpp" class="img-wpp">
+
+    </a>
+
+
+    <div class="menu">
+
+        <img src="./img/logo-header.png">
+        <a>Home</a>
+        <a href="nossos-servicos.html">Nossos Serviços</a>
+        <a>Fale Conosco</a>
+
+    </div>
+
+    <form class="formulario" 
+        action="https://google.com" 
+        method="post" 
+        encType="multipart/form-data">
+        <!-- colocar o link do email com o formcarry no lugar do google -->
+            <input placeholder="Seu nome" type="text" name="nome">
+            <input placeholder="Seu telefone" type="tel" name="telefone">
+            <textarea placeholder="Digite seu problema aqui..." name="duvida"></textarea>
+            <button class="botao-orcamento" type="submit">Pedir Orçamento</button>
+
+    </form>
+
+
+
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
